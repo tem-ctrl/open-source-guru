@@ -93,6 +93,8 @@ async function Profile({ params, searchParams }: Props) {
           <a
             href={profile.githubUrl}
             className="font-mono text-subtle underline-offset-4 hover:underline"
+            target="_blank"
+            rel="noopener"
           >
             @{profile.login} on GitHub
           </a>
